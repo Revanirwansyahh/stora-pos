@@ -1255,13 +1255,58 @@ window.qtyCart = (id, delta) => {
    18. CART INPUT EVENTS
    ========================================================= */
 
-$('#discountInput').addEventListener('input', renderCart);
-$('#paidInput').addEventListener('input', renderCart);
+function clearQuickCashActive() {
+    $$('.quick-cash-btn').forEach(btn => btn.classList.remove('active'));
+}
+
+$('#discountInput').addEventListener('input', () => {
+    clearQuickCashActive();
+    renderCart();
+});
+
+$('#paidInput').addEventListener('input', () => {
+    clearQuickCashActive();
+    renderCart();
+});
 
 $('#clearCart').onclick = () => {
     cart = [];
+    $('#paidInput').value = '';
+    clearQuickCashActive();
     renderCart();
 };
+
+document.addEventListener('click', event => {
+    const button = event.target.closest('.quick-cash-btn');
+    if (!button) return;
+
+    if ($('#paymentMethod').value !== 'Tunai') return;
+
+    if (!cart.length) {
+        toast('Pilih produk ke keranjang terlebih dahulu.');
+        return;
+    }
+
+    const subtotal = cart.reduce((sum, item) => {
+        const product = products.find(
+            entry => Number(entry.id) === item.product_id
+        );
+
+        return sum +
+            Number(product?.selling_price || 0) * item.quantity;
+    }, 0);
+
+    const discount = Math.max(0, Number($('#discountInput').value || 0));
+    const total = Math.max(0, subtotal - discount);
+    const value = button.dataset.cash;
+
+    $('#paidInput').value = value === 'exact' ? total : Number(value);
+
+    clearQuickCashActive();
+    button.classList.add('active');
+
+    renderCart();
+});
 
 /* =========================================================
    19. CHECKOUT
@@ -1272,6 +1317,9 @@ function syncPaymentMethod() {
     const isCash = $('#paymentMethod').value === 'Tunai';
 
     $('#paidField').hidden = !isCash;
+    if ($('#quickCashGroup')) {
+        $('#quickCashGroup').hidden = !isCash;
+    }
     $('#paidInput').disabled = !isCash;
 
     if (!isCash) $('#paidInput').value = '';

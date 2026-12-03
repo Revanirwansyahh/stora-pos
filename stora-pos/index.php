@@ -664,6 +664,15 @@
                     >
                 </label>
 
+                <div class="quick-cash" id="quickCashGroup" aria-label="Pilihan pecahan uang cepat">
+                    <button type="button" class="quick-cash-btn" data-cash="exact">Uang Pas</button>
+                    <button type="button" class="quick-cash-btn" data-cash="5000">Rp 5 rb</button>
+                    <button type="button" class="quick-cash-btn" data-cash="10000">Rp 10 rb</button>
+                    <button type="button" class="quick-cash-btn" data-cash="20000">Rp 20 rb</button>
+                    <button type="button" class="quick-cash-btn" data-cash="50000">Rp 50 rb</button>
+                    <button type="button" class="quick-cash-btn" data-cash="100000">Rp 100 rb</button>
+                </div>
+
                 <div class="change-line">
                     <span>Kembalian</span>
                     <strong id="changeAmount">Rp 0</strong>
