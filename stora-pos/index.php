@@ -24,7 +24,9 @@
     <aside class="sidebar">
 
         <a class="brand" href="#" data-page="dashboard">
-            <span class="brand-mark">s</span>
+            <span class="brand-mark">
+                <img src="assets/images/stora-logo-outline.png" alt="Logo STOЯA">
+            </span>
             <span>
                 stora<span class="brand-dot">.</span>
                 <small>RETAIL MANAGEMENT</small>
@@ -106,7 +108,6 @@
                 <strong>Ainul Haqq</strong>
                 <small>Store Manager</small>
             </div>
-            <span class="more">•••</span>
         </div>
 
     </aside>
@@ -124,7 +125,6 @@
 
             <div class="top-actions">
                 <span class="date-label" id="todayLabel"></span>
-                <button class="icon-button" title="Notifikasi">♧</button>
                 <div class="profile-mini">A</div>
             </div>
         </header>
@@ -144,6 +144,7 @@
                         Ringkasan aktivitas operasional toko hari ini.
                     </p>
                 </div>
+                <img class="hero-brand-logo" src="assets/images/stora-brand-logo.png" alt="stora. — Smarter Retail, Simplified">
 
             </div>
 
@@ -340,10 +341,11 @@
 
             <div class="page-heading">
                 <div>
-                    <div class="eyebrow">KATALOG / MASTER DATA</div>
-                    <h1>Produk</h1>
+                    <div class="eyebrow">TOKO SEJAHTERA / REGISTER #01</div>
+                    <h1>Manajemen Produk</h1>
                     <p class="muted">Kelola katalog dan informasi produk toko.</p>
                 </div>
+                <img class="hero-brand-logo" src="assets/images/stora-brand-logo.png" alt="stora. — Smarter Retail, Simplified">
 
                 <button class="btn btn-primary" id="addProductBtn">
                     ＋ Tambah produk
@@ -412,12 +414,13 @@
 
             <div class="page-heading">
                 <div>
-                    <div class="eyebrow">OPERASIONAL / INVENTORY</div>
+                    <div class="eyebrow">TOKO SEJAHTERA / REGISTER #01</div>
                     <h1>Persediaan</h1>
                     <p class="muted">
-                        Catat barang masuk, keluar, dan penyesuaian stok.
+                        Pantau ketersediaan stok produk.
                     </p>
                 </div>
+                <img class="hero-brand-logo" src="assets/images/stora-brand-logo.png" alt="stora. — Smarter Retail, Simplified">
 
                 <button class="btn btn-primary" id="stockActionBtn">
                     ＋ Perbarui stok
@@ -480,12 +483,13 @@
 
     <div class="page-heading">
         <div>
-            <div class="eyebrow">OPERASIONAL / POINT OF SALE</div>
-            <h1>Kasir</h1>
+            <div class="eyebrow">TOKO SEJAHTERA / REGISTER #01</div>
+            <h1>Kasir &amp; Penjualan POS</h1>
             <p class="muted">
-                Pilih produk dan selesaikan transaksi pelanggan.
+                Kelola transaksi penjualan toko.
             </p>
         </div>
+        <img class="hero-brand-logo" src="assets/images/stora-brand-logo.png" alt="stora. — Smarter Retail, Simplified">
 
     </div>
 
@@ -691,12 +695,13 @@
 
             <div class="page-heading">
                 <div>
-                    <div class="eyebrow">OPERASIONAL / STOCK LOG</div>
-                    <h1>Pergerakan stok</h1>
+                    <div class="eyebrow">TOKO SEJAHTERA / REGISTER #01</div>
+                    <h1>Pergerakan Stok</h1>
                     <p class="muted">
-                        Riwayat perubahan persediaan produk.
+                        Pantau perubahan dan riwayat pergerakan stok.
                     </p>
                 </div>
+                <img class="hero-brand-logo" src="assets/images/stora-brand-logo.png" alt="stora. — Smarter Retail, Simplified">
 
                 <button class="btn btn-primary" data-go="inventory">
                     ＋ Catat pergerakan
@@ -729,12 +734,13 @@
 
             <div class="page-heading">
                 <div>
-                    <div class="eyebrow">OPERASIONAL / SALES</div>
-                    <h1>Transaksi</h1>
+                    <div class="eyebrow">TOKO SEJAHTERA / REGISTER #01</div>
+                    <h1>Riwayat Transaksi</h1>
                     <p class="muted">
-                        Daftar transaksi penjualan yang tercatat.
+                        Lihat dan telusuri transaksi penjualan toko.
                     </p>
                 </div>
+                <img class="hero-brand-logo" src="assets/images/stora-brand-logo.png" alt="stora. — Smarter Retail, Simplified">
 
                 <button class="btn btn-primary" data-go="pos">
                     ＋ Transaksi baru
@@ -767,12 +773,13 @@
 
             <div class="page-heading">
                 <div>
-                    <div class="eyebrow">INSIGHTS / BUSINESS</div>
-                    <h1>Laporan</h1>
+                    <div class="eyebrow">TOKO SEJAHTERA / REGISTER #01</div>
+                    <h1>Laporan Penjualan</h1>
                     <p class="muted">
-                        Ringkasan performa penjualan toko.
+                        Analisis performa dan hasil penjualan toko.
                     </p>
                 </div>
+                <img class="hero-brand-logo" src="assets/images/stora-brand-logo.png" alt="stora. — Smarter Retail, Simplified">
 
                 <button class="btn btn-secondary" onclick="window.print()">
                     Cetak laporan
