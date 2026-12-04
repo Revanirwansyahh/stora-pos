@@ -154,7 +154,7 @@
                 <div class="metric">
                     <div class="metric-top">
                         <span>Total penjualan hari ini</span>
-                        <span class="metric-icon gold" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H19v3"/><path d="M3 7.5V17a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1H5.5A2.5 2.5 0 0 1 3 7.5Z"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/></svg></span>
+                        <span class="metric-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H19v3"/><path d="M3 7.5V17a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1H5.5A2.5 2.5 0 0 1 3 7.5Z"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/></svg></span>
                     </div>
                     <strong id="salesToday">Rp 0</strong>
                     <small class="positive">↗ Ringkasan penjualan hari ini</small>
@@ -163,7 +163,7 @@
                 <div class="metric">
                     <div class="metric-top">
                         <span>Transaksi selesai</span>
-                        <span class="metric-icon sand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9.5 8h5M9.5 12h5"/></svg></span>
+                        <span class="metric-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9.5 8h5M9.5 12h5"/></svg></span>
                     </div>
                     <strong id="transactionCount">
                         0 <small class="metric-unit">Trx</small>
@@ -174,7 +174,7 @@
                 <div class="metric">
                     <div class="metric-top">
                         <span>Total produk aktif</span>
-                        <span class="metric-icon green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg></span>
+                        <span class="metric-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg></span>
                     </div>
                     <strong id="totalProducts">
                         0 <small class="metric-unit">SKU</small>
@@ -185,7 +185,7 @@
                 <div class="metric">
                     <div class="metric-top">
                         <span>Peringatan stok menipis</span>
-                        <span class="metric-icon red" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4L12 4Z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></span>
+                        <span class="metric-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4L12 4Z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></span>
                     </div>
                     <strong class="danger-number" id="lowStock">
                         0 <small class="metric-unit">Produk</small>

@@ -425,31 +425,13 @@ textarea:focus-visible {
 .metric-icon {
     width: 35px;
     height: 35px;
-    border-radius: 9px;
+    border-radius: 50%;
+    background: #F5EEDC;
+    color: #A18445;
     display: grid;
     place-items: center;
     font-size: 16px;
     flex: none;
-}
-
-.metric-icon.gold {
-    background: var(--gold-soft);
-    color: #A9792E;
-}
-
-.metric-icon.sand {
-    background: #F1E9E1;
-    color: #80634C;
-}
-
-.metric-icon.green {
-    background: var(--green-soft);
-    color: var(--green);
-}
-
-.metric-icon.red {
-    background: var(--red-soft);
-    color: var(--red);
 }
 
 .metric-unit {
@@ -2455,7 +2437,6 @@ td strong {
     place-items: center;
     width: 38px;
     height: 38px;
-    border-radius: 10px;
     font-size: 0;
 }
 
