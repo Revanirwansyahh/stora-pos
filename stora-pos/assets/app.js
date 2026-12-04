@@ -766,7 +766,7 @@ async function loadDashboard() {
 
     $('#transactionCount').innerHTML = `
         ${data.today.transactions || 0}
-        <small class="metric-unit">Trx</small>
+        <small class="metric-unit">Transaksi</small>
     `;
 
     $('#totalProducts').innerHTML = `
