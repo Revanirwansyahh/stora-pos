@@ -277,8 +277,6 @@ textarea:focus-visible {
 .profile-mini {
     width: 31px;
     height: 31px;
-    background: var(--brown-dark);
-    color: #FFFFFF;
     font-size: 11px;
 }
 
