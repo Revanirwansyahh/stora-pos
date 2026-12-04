@@ -687,7 +687,7 @@
                     id="payButton"
                     type="button"
                 >
-                    Proses pembayaran →
+                    Proses pembayaran
                 </button>
 
             </div>
